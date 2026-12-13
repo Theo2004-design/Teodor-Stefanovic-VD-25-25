@@ -1,0 +1,401 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #141518;
+    color: #e4e6eb;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0b0c0e;
+    border-bottom: 2px solid #9e2a2b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.traka {
+    width: 85%;
+    margin: 0 auto;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.naziv {
+    color: #c89b3c;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#cek {
+    display: none;
+}
+
+.ikonica {
+    display: none;
+    font-size: 26px;
+    color: #e4e6eb;
+    cursor: pointer;
+}
+
+.meni {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.meni li {
+    margin-left: 18px;
+}
+
+.meni li a {
+    color: #e4e6eb;
+    text-decoration: none;
+    padding: 6px 12px;
+}
+
+.meni li a:hover,
+.meni li a.trenutna {
+    background-color: #9e2a2b;
+    color: #ffffff;
+    border-radius: 4px;
+}
+
+.uvod {
+    background-image: linear-gradient(rgba(14, 15, 18, 0.65), rgba(14, 15, 18, 0.75)), url("slike/pozadina.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 95px 20px;
+    border-bottom: 1px solid #323640;
+    animation: ulaz 1.2s;
+}
+
+.uvod h1 {
+    margin-top: 0;
+    font-size: 36px;
+    color: #c89b3c;
+}
+
+.dugme {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 22px;
+    background-color: #9e2a2b;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.dugme:hover {
+    background-color: #c89b3c;
+    color: #0b0c0e;
+}
+
+.okvir {
+    width: 85%;
+    margin: 40px auto;
+}
+
+.okvir h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #c89b3c;
+}
+
+.uvod-tekst {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #b8bec8;
+}
+
+.razmak-naslov {
+    margin-top: 50px;
+}
+
+.red {
+    display: flex;
+    justify-content: space-between;
+}
+
+.kutija {
+    width: 31%;
+    background-color: #1e2026;
+    border: 1px solid #323640;
+    border-radius: 5px;
+    padding: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.kutija:hover {
+    border-color: #c89b3c;
+}
+
+.kutija img {
+    width: 100%;
+    height: 230px;
+    object-fit: fill;
+    display: block;
+}
+
+.cena {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c89b3c;
+    margin: 10px 0 5px;
+}
+
+.lore-blok {
+    display: flex;
+    gap: 25px;
+    background-color: #1e2026;
+    border: 1px solid #323640;
+    padding: 20px;
+    margin-bottom: 25px;
+    align-items: center;
+}
+
+.lore-blok img {
+    width: 45%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.lore-tekst {
+    width: 55%;
+}
+
+.lore-tekst h3,
+.lore-dugi-tekst h3 {
+    color: #c89b3c;
+    margin-top: 0;
+}
+
+.lore-dugi-tekst {
+    background-color: #1e2026;
+    border: 1px solid #323640;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.lore-dugi-tekst h3 {
+    margin-top: 22px;
+}
+
+.lore-dugi-tekst h3:first-child {
+    margin-top: 0;
+}
+
+.lista {
+    width: 70%;
+    margin: 0 auto;
+    background-color: #1e2026;
+    border: 1px solid #323640;
+}
+
+.stavka {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 16px;
+    border-bottom: 1px solid #323640;
+}
+
+.stavka:nth-child(even) {
+    background-color: #18191e;
+}
+
+.stavka:last-child {
+    border-bottom: none;
+}
+
+.stavka:hover {
+    background-color: #2a2d36;
+}
+
+.galerija {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+}
+
+.slika-okvir {
+    width: 23.5%;
+    margin-bottom: 20px;
+    background-color: #1e2026;
+    border: 1px solid #323640;
+    padding: 10px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.slika-okvir:hover {
+    border-color: #c89b3c;
+}
+
+.slika-okvir img {
+    width: 100%;
+    height: 260px;
+    object-fit: fill;
+    display: block;
+}
+
+.slika-okvir p {
+    margin: 10px 0 4px;
+    font-size: 14px;
+    color: #d0d4dc;
+    text-align: center;
+}
+
+.kontakt-deo {
+    display: flex;
+    justify-content: space-between;
+}
+
+.forma {
+    width: 60%;
+    background-color: #1e2026;
+    padding: 20px;
+    border: 1px solid #323640;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.forma label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.forma input,
+.forma textarea {
+    padding: 8px;
+    background-color: #141518;
+    color: #e4e6eb;
+    border: 1px solid #444957;
+    font-size: 15px;
+}
+
+.forma input:focus,
+.forma textarea:focus {
+    outline: none;
+    border-color: #c89b3c;
+}
+
+.podaci {
+    width: 35%;
+    background-color: #1e2026;
+    padding: 20px;
+    border: 1px solid #323640;
+    box-sizing: border-box;
+}
+
+.podaci h3 {
+    color: #c89b3c;
+    margin-top: 0;
+}
+
+footer {
+    background-color: #0b0c0e;
+    color: #9ba1ab;
+    text-align: center;
+    padding: 16px;
+    margin-top: 40px;
+    border-top: 2px solid #9e2a2b;
+}
+
+@keyframes ulaz {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .red {
+        flex-wrap: wrap;
+    }
+
+    .kutija {
+        width: 48%;
+        margin-bottom: 20px;
+    }
+
+    .slika-okvir {
+        width: 49%;
+    }
+
+    .lore-blok {
+        flex-direction: column;
+    }
+
+    .lore-blok img,
+    .lore-tekst {
+        width: 100%;
+    }
+
+    .lista {
+        width: 95%;
+    }
+
+    .kontakt-deo {
+        flex-direction: column;
+    }
+
+    .forma,
+    .podaci {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .ikonica {
+        display: block;
+    }
+
+    .meni {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #0b0c0e;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        text-align: center;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #9e2a2b;
+    }
+
+    .meni li {
+        margin: 8px 0;
+    }
+
+    #cek:checked ~ .meni {
+        display: flex;
+    }
+
+    .kutija,
+    .slika-okvir {
+        width: 100%;
+    }
+
+    .uvod h1 {
+        font-size: 26px;
+    }
+}

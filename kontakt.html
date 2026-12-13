@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Warhammer Srbija</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+    <header>
+        <div class="traka">
+            <a href="index.html" class="naziv">Warhammer Srbija</a>
+            <input type="checkbox" id="cek">
+            <label for="cek" class="ikonica">&#9776;</label>
+            <ul class="meni">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="lore.html">Priča</a></li>
+                <li><a href="prodavnica.html">Prodavnica</a></li>
+                <li><a href="galerija.html">Galerija</a></li>
+                <li><a href="kontakt.html" class="trenutna">Kontakt</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="okvir">
+        <h2>Porudžbine i kontakt</h2>
+        <div class="kontakt-deo">
+            <form class="forma" action="#" method="post">
+                <label for="ime">Ime i prezime:</label>
+                <input type="text" id="ime" name="ime" required>
+
+                <label for="mejl">Email:</label>
+                <input type="email" id="mejl" name="mejl" required>
+
+                <label for="grad">Grad:</label>
+                <input type="text" id="grad" name="grad" required>
+
+                <label for="tekst">Šta želite da poručite ili pitate:</label>
+                <textarea id="tekst" name="tekst" rows="5" required></textarea>
+
+                <button type="submit" class="dugme">Pošalji porudžbinu</button>
+            </form>
+
+            <div class="podaci">
+                <h3>Podaci za Srbiju</h3>
+                <p>Slanje brzom poštom po celoj Srbiji.</p>
+                <p>Preuzimanje: Beograd i Novi Sad</p>
+                <p>Telefon: 064/123-4567</p>
+                <p>Radno vreme: Pon - Sub 10:00 - 20:00</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Warhammer Srbija - 2026</p>
+    </footer>
+
+</body>
+</html>
